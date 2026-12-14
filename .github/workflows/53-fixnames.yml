@@ -1,0 +1,39 @@
+name: Fix uploaded file names
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Strip upload prefixes
+        run: |
+          set -e
+          git config user.name "heshameldebo1"
+          git config user.email "heshamsaleh0008@gmail.com"
+          changed=0
+          git ls-files | while read -r f; do
+            b=$(basename "$f")
+            d=$(dirname "$f")
+            case "$b" in
+              [0-9]*-*)
+                nb="${b#*-}"
+                if [ ! -e "$d/$nb" ]; then
+                  if [ "$d" = "." ]; then git mv "$f" "$nb"; else git mv "$f" "$d/$nb"; fi
+                  echo "renamed $f -> $d/$nb"
+                fi
+                ;;
+            esac
+          done
+          if git status --porcelain | grep -q .; then
+            git commit -m "Restore original file names"
+            git push
+          else
+            echo "nothing to rename"
+          fi
