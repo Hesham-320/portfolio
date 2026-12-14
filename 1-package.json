@@ -1,0 +1,22 @@
+{
+  "name": "hesham-saleh-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Hesham Saleh — Odoo ERP Consultant | Data Analyst | Business Intelligence",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "export": "next build"
+  },
+  "dependencies": {
+    "next": "^15.5.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "typescript": "^5.9.3"
+  }
+}
