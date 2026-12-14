@@ -87,7 +87,7 @@ export default function Portfolio({
               <div className="hero-socials">
                 <a
                   className="icon-link"
-                  href="https://github.com/heshameldebo1"
+                  href="https://github.com/Hesham-320"
                   target="_blank"
                   rel="noreferrer noopener"
                   aria-label="GitHub"
