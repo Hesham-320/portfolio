@@ -63,8 +63,8 @@ export default function Header({ ui, brandName, brandSub, lang, cvHref }: Props)
     <header className="header" data-scrolled={scrolled}>
       <style>{`
         .brand-avatar {
-          width: 30px;
-          height: 30px;
+          width: 40px;
+          height: 40px;
           border-radius: 50%;
           object-fit: cover;
           display: block;
@@ -75,8 +75,8 @@ export default function Header({ ui, brandName, brandSub, lang, cvHref }: Props)
         }
         @media (max-width: 640px) {
           .brand-avatar {
-            width: 27px;
-            height: 27px;
+            width: 34px;
+            height: 34px;
           }
         }
       `}</style>
@@ -86,8 +86,8 @@ export default function Header({ ui, brandName, brandSub, lang, cvHref }: Props)
             className="brand-avatar"
             src={withBase("/portrait-avatar.webp")}
             alt=""
-            width={120}
-            height={120}
+            width={160}
+            height={160}
             aria-hidden="true"
           />
           <span>
