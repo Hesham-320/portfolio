@@ -61,11 +61,35 @@ export default function Header({ ui, brandName, brandSub, lang, cvHref }: Props)
 
   return (
     <header className="header" data-scrolled={scrolled}>
+      <style>{`
+        .brand-avatar {
+          width: 30px;
+          height: 30px;
+          border-radius: 50%;
+          object-fit: cover;
+          display: block;
+          flex: none;
+          border: 1px solid var(--accent-line);
+          box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 14%, transparent);
+          background: var(--surface-2);
+        }
+        @media (max-width: 640px) {
+          .brand-avatar {
+            width: 27px;
+            height: 27px;
+          }
+        }
+      `}</style>
       <div className="wrap header-inner">
         <a className="brand" href={withBase("/")} aria-label={brandName}>
-          <span className="brand-mark" aria-hidden>
-            HS
-          </span>
+          <img
+            className="brand-avatar"
+            src={withBase("/portrait-avatar.webp")}
+            alt=""
+            width={120}
+            height={120}
+            aria-hidden="true"
+          />
           <span>
             {brandName}
             <small>{brandSub}</small>
