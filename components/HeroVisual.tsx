@@ -1,11 +1,20 @@
 import type { Content } from "../content/types";
-import { Box, Chart, Cpu, Factory, Layers, Shield, Spark } from "./Icons";
+import { Box, Chart, Cpu, Doc, Factory, Layers, Shield, Spark } from "./Icons";
 
-const NODE_ICONS = [Chart, Box, Layers, Spark, Factory, Shield];
+const NODE_ICONS = [Layers, Box, Chart, Factory, Spark, Shield, Doc, Cpu];
 
 // Odoo modules only. BI belongs to the analytics side, which the panel labels
 // separately, so it is never dressed up as a module here.
-const MODULES = ["Sales", "Purchase", "Inventory", "Accounting", "Manufacturing", "CRM"];
+const MODULES = [
+  "Inventory",
+  "Purchase",
+  "Sales",
+  "Manufacturing",
+  "Accounting",
+  "CRM",
+  "HR",
+  "POS",
+];
 
 export default function HeroVisual({ visual }: { visual: Content["hero"]["visual"] }) {
   const heights = [42, 58, 50, 72, 64, 88, 76];
@@ -22,7 +31,7 @@ export default function HeroVisual({ visual }: { visual: Content["hero"]["visual
         }
         .visual .flow {
           display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(104px, 1fr));
+          grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
           gap: 7px;
           margin-bottom: 14px;
         }
