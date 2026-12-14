@@ -102,7 +102,7 @@ export default function Header({ ui, brandName, brandSub, lang, cvHref }: Props)
         <a className="brand" href={withBase("/")} aria-label={brandName}>
           <img
             className="brand-avatar"
-            src={withBase("/portrait-avatar.webp")}
+            src={withBase("/avatar.webp")}
             alt=""
             width={320}
             height={320}
