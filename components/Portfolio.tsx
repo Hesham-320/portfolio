@@ -375,7 +375,7 @@ export default function Portfolio({
               </div>
             </Reveal>
 
-            <div className="cred-grid">
+            <div className="cred-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}>
               {credentials.items.map((item, i) => (
                 <Reveal className="card cred" key={item.title} delay={i * 70}>
                   <div>
@@ -386,14 +386,6 @@ export default function Portfolio({
                   </div>
                 </Reveal>
               ))}
-
-              <Reveal className="card cred cred--placeholder" delay={140}>
-                <div>
-                  <div className="cred-tag">{credentials.placeholder.tag}</div>
-                  <h3>{credentials.placeholder.title}</h3>
-                  <p className="cred-text">{credentials.placeholder.text}</p>
-                </div>
-              </Reveal>
             </div>
           </div>
         </section>
