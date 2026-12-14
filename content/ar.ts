@@ -491,8 +491,8 @@ export const ar: Content = {
       {
         key: "github",
         label: "GitHub",
-        value: "heshameldebo1",
-        href: "https://github.com/heshameldebo1",
+        value: "Hesham-320",
+        href: "https://github.com/Hesham-320",
       },
     ],
   },
