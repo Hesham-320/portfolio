@@ -1,6 +1,7 @@
 import type { Content } from "../content/types";
 import { withBase } from "../lib/base";
 import Header from "./Header";
+import HeroPortrait from "./HeroPortrait";
 import HeroVisual from "./HeroVisual";
 import Projects from "./Projects";
 import Reveal from "./Reveal";
@@ -137,9 +138,13 @@ export default function Portfolio({
               </p>
             </div>
 
-            <Reveal>
-              <HeroVisual visual={hero.visual} />
-            </Reveal>
+            <div className="hero-visual-col">
+              <HeroPortrait name={brandName} />
+
+              <Reveal>
+                <HeroVisual visual={hero.visual} />
+              </Reveal>
+            </div>
           </div>
         </section>
 
